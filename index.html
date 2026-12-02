@@ -1,191 +1,138 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#171915">
-  <meta name="referrer" content="no-referrer">
-  <meta name="description" content="SOLUS STUDIO разрабатывает сайты и интерфейсы, создаёт Telegram-ботов и подключает API для автоматизации бизнес-процессов.">
-  <title>SOLUS STUDIO — сайты, интерфейсы и автоматизация</title>
-  <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="style.css">
-  <script type="module" src="scene.mjs"></script>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#f5f2e9">
+  <meta name="referrer" content="no-referrer"><meta name="description" content="Независимая студия цифровой разработки. Изучите мебельный магазин с 3D-конфигуратором, предзаказ в кофейне, запись в автосервис и CRM в действии.">
+  <meta property="og:type" content="website"><meta property="og:title" content="SOLUS STUDIO — цифровые решения для бизнеса"><meta property="og:description" content="Независимая студия цифровой разработки. Изучите мебельный магазин с 3D-конфигуратором, предзаказ в кофейне, запись в автосервис и CRM в действии.">
+  <title>SOLUS STUDIO — цифровые решения для бизнеса</title><link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="stylesheet" href="atlas.css"><script type="module" src="atlas.mjs"></script>
 </head>
 <body id="top">
-  <a class="skip-link" href="#work">К проектам</a>
-  <main>
-    <div class="opening" id="opening">
-      <div class="stage" aria-hidden="true">
-        <div class="stage-light"></div>
-        <div class="object-frame">
-          <picture class="object-poster">
-            <source media="(max-width: 600px)" srcset="assets/fold-640.webp">
-            <img src="assets/fold.webp" width="1040" height="1040" alt="" fetchpriority="high">
-          </picture>
-          <canvas id="sculpture"></canvas>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="wrap">
+    <a class="brand" href="#top" aria-label="SOLUS STUDIO, к началу"><span class="mark" aria-hidden="true"><i></i></span><span class="word"><span>SOLUS.</span><span>STUDIO</span></span></a>
+    <nav class="nav" aria-label="Главная навигация">
+      <a class="wide-nav" href="#work">Решения</a><a class="wide-nav" href="#services">Услуги</a>
+      <a href="en.html" hreflang="en" lang="en" aria-label="EN — English version">EN</a>
+      <a class="contact-link" href="https://t.me/N1xxxs">Связаться со студией ↗</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <section id="opening" class="intro" aria-labelledby="hero-title">
+      <div><p class="eyebrow">Независимая студия разработки</p><h1 id="hero-title">Цифровые <em>решения.</em></h1></div>
+      <p class="intro-copy">Создаём сайты, магазины и внутренние системы для бизнеса. Изучите проекты в своей отрасли.</p>
+    </section>
+    <div id="projects"><span id="projects-title"></span><span id="work-title"></span></div>
+    <section class="catalog" id="work" data-catalog aria-label="Решения для бизнеса">
+      <div class="index">
+        <p class="sector-label desktop-label" id="industries">Отрасли</p>
+        <div class="tabs" data-industries aria-labelledby="industries">
+                <a id="tab-forma" href="#project-forma">Мебель и интерьер</a>
+                <a id="tab-brew" href="#project-brew">Кофейни и рестораны</a>
+                <a id="tab-fixlab" href="#project-fixlab">Автосервисы</a>
+                <a id="tab-flowpilot" href="#project-flowpilot">Автоматизация</a>
+                <a id="tab-stay" href="#project-stay">Гостиничный бизнес</a>
+                <a id="tab-legal-technology" href="#project-legal-technology">Юридические услуги</a>
         </div>
-        <div class="stage-shade"></div>
+        <label class="mobile-select"><span class="sector-label">Отрасли</span>
+          <select>
+                  <option value="forma">Мебель и интерьер</option>
+                  <option value="brew">Кофейни и рестораны</option>
+                  <option value="fixlab">Автосервисы</option>
+                  <option value="flowpilot">Автоматизация</option>
+                  <option value="stay">Гостиничный бизнес</option>
+                  <option value="legal-technology">Юридические услуги</option>
+          </select>
+        </label>
       </div>
-
-      <section class="hero" aria-labelledby="hero-title">
-        <header class="masthead">
-          <a class="wordmark" href="#top" aria-label="SOLUS STUDIO, к началу"><span>SOLUS<span class="mark-period">.</span></span><span>STUDIO</span></a>
-          <nav class="mastnav" aria-label="Главная навигация">
-            <a href="#services">Услуги</a>
-            <a href="#work">Проекты</a>
-            <a class="button button-acid" href="https://t.me/N1xxxs" aria-label="Связаться с SOLUS STUDIO в Telegram">Связаться</a>
-          </nav>
-        </header>
-
-        <div class="hero-main">
-          <p class="kicker"><span class="signal-mark" aria-hidden="true"></span>Студия цифровой разработки</p>
-          <h1 id="hero-title" class="hero-title" lang="en">SOLUS<br>
-            STUDIO<span aria-hidden="true">.</span></h1>
-          <p class="hero-positioning">Разрабатываем сайты и интерфейсы.<br>Автоматизируем бизнес-процессы.</p>
-        </div>
-
-        <div class="hero-baseline">
-          <a class="work-jump" href="#work"><span aria-hidden="true" class="jump-stroke"></span>Смотреть проекты</a>
-          <button class="motion-button" id="motion-toggle" type="button" hidden>Выключить 3D</button>
-        </div>
-      </section>
-
-      <section class="work-heading" id="work" aria-labelledby="work-title" tabindex="-1">
-        <div class="work-heading-inner">
-          <p class="kicker"><span class="signal-mark" aria-hidden="true"></span>Витрина студии</p>
-          <h2 id="work-title">Избранные<br>проекты<span>.</span></h2>
-          <p class="work-summary">Сайт юридической компании и два концепта с интерактивными демонстрациями.</p>
-        </div>
-      </section>
-    </div>
-
-    <section class="exhibition" aria-label="Кейсы SOLUS STUDIO">
-      <article class="feature">
-        <div class="feature-heading">
-          <div>
-            <p class="kicker project-type">Клиентский проект</p>
-            <h3 lang="en">Legal Technology</h3>
-          </div>
-          <p>Корпоративный сайт с каталогом услуг, поиском и понятным маршрутом к контактам компании.</p>
-        </div>
-        <a class="project-image feature-image" href="cases/legal-technology.html" aria-label="Открыть кейс Legal Technology">
-          <picture>
-            <source media="(max-width: 600px)" srcset="assets/work/legal-mobile-400.webp 400w, assets/work/legal-mobile-800.webp 800w" sizes="92vw" width="400" height="664">
-            <img src="assets/legal-desktop.webp" srcset="assets/work/legal-desktop-768.webp 768w, assets/work/legal-desktop-1200.webp 1200w, assets/legal-desktop.webp 1680w" sizes="91vw" width="1680" height="785" alt="Первый экран демоверсии Legal Technology с изображением Фемиды и кнопкой записи на консультацию" loading="lazy" decoding="async">
-          </picture>
-        </a>
-        <div class="project-caption"><span>Скриншот демоверсии сайта</span><a href="cases/legal-technology.html">Читать кейс</a></div>
-      </article>
-
-      <div class="concepts">
-        <article class="concept concept-fixlab">
-          <a class="project-image" href="cases/fixlab.html" aria-label="Открыть кейс FIXLAB">
-            <picture>
-              <source media="(max-width: 600px)" srcset="assets/work/fixlab-mobile-400.webp 400w, assets/work/fixlab-mobile-800.webp 800w" sizes="92vw" width="400" height="963">
-              <img src="assets/fixlab-desktop.webp" srcset="assets/work/fixlab-desktop-768.webp 768w, assets/work/fixlab-desktop-1200.webp 1200w, assets/fixlab-desktop.webp 1680w" sizes="46vw" width="1680" height="1170" alt="Главная страница FIXLAB с предложением ремонтной мастерской и быстрым переходом к оценке ремонта" loading="lazy" decoding="async">
-            </picture>
-          </a>
-          <div class="concept-copy">
-            <p class="kicker project-type">Демонстрационный концепт</p>
-            <h3 lang="en">FIXLAB</h3>
-            <p>Мастерская по ремонту техники. Посетитель может пройти сценарий предварительной оценки.</p>
-            <a class="case-link" href="cases/fixlab.html">Читать кейс</a>
-          </div>
-        </article>
-
-        <article class="concept concept-flowpilot">
-          <div class="concept-copy">
-            <p class="kicker project-type">Демонстрационный концепт</p>
-            <h3 lang="en">FLOWPILOT</h3>
-            <p>Лендинг студии автоматизации с интерактивным показом маршрута заявки.</p>
-            <a class="case-link" href="cases/flowpilot.html">Читать кейс</a>
-          </div>
-          <a class="project-image" href="cases/flowpilot.html" aria-label="Открыть кейс FLOWPILOT">
-            <picture>
-              <source media="(max-width: 600px)" srcset="assets/work/flowpilot-mobile-400.webp 400w, assets/work/flowpilot-mobile-800.webp 800w" sizes="92vw" width="400" height="679">
-              <img src="assets/flowpilot-desktop.webp" srcset="assets/work/flowpilot-desktop-768.webp 768w, assets/work/flowpilot-desktop-1200.webp 1200w, assets/flowpilot-desktop.webp 1680w" sizes="39vw" width="1680" height="1055" alt="Лендинг FLOWPILOT с интерфейсом демонстрации автоматизации заявок" loading="lazy" decoding="async">
-            </picture>
-          </a>
-        </article>
+      <div class="panels">
+          <article class="project" id="project-forma">
+            <div class="cover"><img width="720" height="320" src="assets/atlas/forma-720.webp" srcset="assets/atlas/forma-720.webp 720w, assets/atlas/forma-1440.webp 1440w" sizes="(max-width: 650px) calc(100vw - 36px), (max-width: 1750px) 65vw, 1090px" alt="Диван Sella в тёплой кирпичной обивке из коллекции FORMA" fetchpriority="high"></div>
+            <div class="caption">
+              <div><p class="meta">Мебельный магазин · Интерактивное демо</p>
+                <h2>FORMA</h2><p class="project-copy">Покупатель собирает диван в 3D, выбирает ткань и сразу видит стоимость.</p></div>
+              <div class="actions"><a class="action" href="/demos/forma/configurator/">Настроить мебель <span aria-hidden="true">↗</span></a>
+                <a class="case-link" href="cases/forma.html">О проекте<span class="sr-only"> FORMA</span></a></div>
+            </div>
+          </article>
+          <article class="project" id="project-brew">
+            <div class="cover"><template><img width="720" height="450" src="assets/cases/brew-cover-720.webp" srcset="assets/cases/brew-cover-720.webp 720w, assets/cases/brew-cover-1440.webp 1440w" sizes="(max-width: 650px) calc(100vw - 36px), (max-width: 1750px) 65vw, 1090px" alt="Первый экран кофейни BREW с айс-латте и входом в меню" decoding="async"></template>
+              <noscript><img width="720" height="450" src="assets/cases/brew-cover-720.webp" srcset="assets/cases/brew-cover-720.webp 720w, assets/cases/brew-cover-1440.webp 1440w" sizes="(max-width: 650px) calc(100vw - 36px), (max-width: 1750px) 65vw, 1090px" alt="Первый экран кофейни BREW с айс-латте и входом в меню" loading="lazy"></noscript></div>
+            <div class="caption">
+              <div><p class="meta">Меню и предзаказ · Интерактивное демо</p>
+                <h2>BREW</h2><p class="project-copy">Гость выбирает напиток, размер, молоко и добавки. Можно проверить цену и оформить демозаказ на самовывоз.</p></div>
+              <div class="actions"><a class="action" href="/demos/brew/#menu">Собрать напиток <span aria-hidden="true">↗</span></a>
+                <a class="case-link" href="cases/brew.html">О проекте<span class="sr-only"> BREW</span></a></div>
+            </div>
+          </article>
+          <article class="project" id="project-fixlab">
+            <div class="cover"><template><img width="720" height="450" src="assets/cases/fixlab-detail-720.webp" srcset="assets/cases/fixlab-detail-720.webp 720w, assets/cases/fixlab-detail-1440.webp 1440w" sizes="(max-width: 650px) calc(100vw - 36px), (max-width: 1750px) 65vw, 1090px" alt="Калькулятор FIXLAB с работами, материалами и итогом визита" decoding="async"></template>
+              <noscript><img width="720" height="450" src="assets/cases/fixlab-detail-720.webp" srcset="assets/cases/fixlab-detail-720.webp 720w, assets/cases/fixlab-detail-1440.webp 1440w" sizes="(max-width: 650px) calc(100vw - 36px), (max-width: 1750px) 65vw, 1090px" alt="Калькулятор FIXLAB с работами, материалами и итогом визита" loading="lazy"></noscript></div>
+            <div class="caption">
+              <div><p class="meta">Калькулятор обслуживания · Интерактивное демо</p>
+                <h2>FIXLAB</h2><p class="project-copy">Водитель получает смету и выбирает время. Та же запись появляется у мастера, который меняет статус визита.</p></div>
+              <div class="actions"><a class="action" href="/demos/fixlab/#/estimate">Рассчитать обслуживание <span aria-hidden="true">↗</span></a>
+                <a class="case-link" href="cases/fixlab.html">О проекте<span class="sr-only"> FIXLAB</span></a></div>
+            </div>
+          </article>
+          <article class="project" id="project-flowpilot">
+            <div id="workflow"><span id="workflow-title"></span><span id="workflow-panel"></span></div>
+            <div class="cover"><template><img width="720" height="450" src="assets/cases/flowpilot-detail-720.webp" srcset="assets/cases/flowpilot-detail-720.webp 720w, assets/cases/flowpilot-detail-1440.webp 1440w" sizes="(max-width: 650px) calc(100vw - 36px), (max-width: 1750px) 65vw, 1090px" alt="Таблица заявок в рабочем пространстве FLOWPILOT" decoding="async"></template>
+              <noscript><img width="720" height="450" src="assets/cases/flowpilot-detail-720.webp" srcset="assets/cases/flowpilot-detail-720.webp 720w, assets/cases/flowpilot-detail-1440.webp 1440w" sizes="(max-width: 650px) calc(100vw - 36px), (max-width: 1750px) 65vw, 1090px" alt="Таблица заявок в рабочем пространстве FLOWPILOT" loading="lazy"></noscript></div>
+            <div class="caption">
+              <div><p class="meta">CRM и рабочее пространство · Интерактивное демо</p>
+                <h2>FLOWPILOT</h2><p class="project-copy">Заявка попадает в очередь. Правило назначает сотрудника и задачу. Команда видит статус и изменения в аналитике.</p></div>
+              <div class="actions"><a class="action" href="/demos/flowpilot/?industry=service#/new">Создать демозаявку <span aria-hidden="true">↗</span></a>
+                <a class="case-link" href="cases/flowpilot.html">О проекте<span class="sr-only"> FLOWPILOT</span></a></div>
+            </div>
+          </article>
+          <article class="project" id="project-stay">
+            <div class="cover"><template><img width="720" height="450" src="assets/cases/stay-cover-720.webp" srcset="assets/cases/stay-cover-720.webp 720w, assets/cases/stay-cover-1440.webp 1440w" sizes="(max-width: 650px) calc(100vw - 36px), (max-width: 1750px) 65vw, 1090px" alt="Главная STAY с фотографией апартаментов и поиском по датам" decoding="async"></template>
+              <noscript><img width="720" height="450" src="assets/cases/stay-cover-720.webp" srcset="assets/cases/stay-cover-720.webp 720w, assets/cases/stay-cover-1440.webp 1440w" sizes="(max-width: 650px) calc(100vw - 36px), (max-width: 1750px) 65vw, 1090px" alt="Главная STAY с фотографией апартаментов и поиском по датам" loading="lazy"></noscript></div>
+            <div class="caption">
+              <div><p class="meta">Апартаменты и бронирование · Интерактивное демо</p>
+                <h2>STAY</h2><p class="project-copy">Гость подбирает апартаменты по датам и числу гостей, проверяет итог и получает демонстрационное подтверждение.</p></div>
+              <div class="actions"><a class="action" href="/demos/stay/apartments/">Подобрать апартаменты <span aria-hidden="true">↗</span></a>
+                <a class="case-link" href="cases/stay.html">О проекте<span class="sr-only"> STAY</span></a></div>
+            </div>
+          </article>
+          <article class="project" id="project-legal-technology">
+            <div class="cover"><template><img width="720" height="450" src="assets/cases/legal-technology-cover-720.webp" srcset="assets/cases/legal-technology-cover-720.webp 720w, assets/cases/legal-technology-cover-1440.webp 1440w" sizes="(max-width: 650px) calc(100vw - 36px), (max-width: 1750px) 65vw, 1090px" alt="Главный экран публичной демоверсии Legal Technology с фирменным образом Фемиды" decoding="async"></template>
+              <noscript><img width="720" height="450" src="assets/cases/legal-technology-cover-720.webp" srcset="assets/cases/legal-technology-cover-720.webp 720w, assets/cases/legal-technology-cover-1440.webp 1440w" sizes="(max-width: 650px) calc(100vw - 36px), (max-width: 1750px) 65vw, 1090px" alt="Главный экран публичной демоверсии Legal Technology с фирменным образом Фемиды" loading="lazy"></noscript></div>
+            <div class="caption">
+              <div><p class="meta">Корпоративный сайт · Клиентский проект</p>
+                <h2>Legal Technology</h2><p class="project-copy">Двуязычный каталог помогает бизнесу найти юридические и бухгалтерские услуги. Для просмотра доступна отдельная публичная демоверсия.</p></div>
+              <div class="actions"><a class="action" href="https://solus-studio.github.io/legaltechpro-demo/">Открыть демоверсию <span aria-hidden="true">↗</span></a>
+                <a class="case-link" href="cases/legal-technology.html">О проекте<span class="sr-only"> Legal Technology</span></a></div>
+            </div>
+          </article>
       </div>
     </section>
-
-    <section class="services" id="services" aria-labelledby="services-title" tabindex="-1">
-      <div class="services-heading">
-        <h2 id="services-title">Услуги<span>.</span></h2>
-        <p>Окончательная стоимость определяется после согласования задачи.</p>
-        <p class="services-note">Хостинг, домен и сторонние сервисы оплачиваются отдельно.</p>
+    <section class="editorial" id="services" aria-labelledby="services-title">
+      <div class="editorial-intro"><h2 id="services-title">Услуги студии</h2><p>Объём работ и стоимость согласуем после разбора задачи. Домен, хостинг и сторонние сервисы оплачиваются отдельно.</p></div>
+      <div>
+          <div class="service-row"><div><h3>Сайты и магазины</h3><p>Помогаем показать услуги и товары, сравнить варианты и перейти к заказу. Для сложного ассортимента проектируем 3D-конфигураторы.</p></div><p class="price">Сайты и интерфейсы — от 18 000 ₽</p></div>
+          <div class="service-row"><div><h3>Приложения и автоматизация</h3><p>Объединяем расчёт, запись, очередь заявок и задачи сотрудников в одном рабочем процессе.</p></div><p class="price">Калькуляторы и квизы — от 8 000 ₽</p></div>
+          <div class="service-row"><div><h3>Telegram-боты и Mini Apps</h3><p>Разбираем, какие действия клиенту удобно выполнять в Telegram и какие данные нужны команде.</p></div><p class="price">Индивидуальный расчёт</p></div>
+          <div class="service-row"><div><h3>CRM, API и интеграции</h3><p>Определяем, какие данные передавать между сайтом и внутренними системами. Возможность подключения ИИ оцениваем по задаче и доступным данным.</p></div><p class="price">Интеграция с CRM — от 12 000 ₽</p></div>
+          <div class="service-row"><div><h3>Техническое сопровождение</h3><p>Обновляем страницы и поддерживаем работу сайта. Состав работ согласуем до запуска.</p></div><p class="price">Базовое — 4 900 ₽/мес. · Бизнес — 8 900 ₽/мес. · Расширенное — 14 900 ₽/мес.</p></div>
       </div>
-      <ul class="service-list">
-        <li>
-          <div class="service-copy">
-            <h3>Сайты и интерфейсы</h3>
-            <p>Помогите клиенту понять ваше предложение и найти нужную услугу с телефона или компьютера.</p>
-          </div>
-          <div class="service-offer">
-            <p class="service-price"><strong>От 18 000 ₽</strong></p>
-            <a href="cases/legal-technology.html">Каталог услуг Legal Technology</a>
-          </div>
-        </li>
-        <li>
-          <div class="service-copy">
-            <h3>Telegram-боты</h3>
-            <p>Принимайте заявки в привычном канале и сразу уведомляйте команду.</p>
-          </div>
-          <div class="service-offer">
-            <p class="service-price"><strong>Индивидуальный расчёт</strong></p>
-            <a href="cases/flowpilot.html#feature-title">Сценарий Telegram-уведомления в демо FLOWPILOT</a>
-          </div>
-        </li>
-        <li>
-          <div class="service-copy">
-            <h3>API и интеграции</h3>
-            <p>Передавайте данные с сайта в CRM автоматически, чтобы команда не переносила заявки вручную.</p>
-          </div>
-          <div class="service-offer">
-            <p class="service-price"><strong>От 12 000 ₽</strong> за интеграцию с CRM</p>
-            <a href="cases/flowpilot.html#feature-title">Сценарий передачи заявки в CRM в демо FLOWPILOT</a>
-          </div>
-        </li>
-        <li>
-          <div class="service-copy">
-            <h3>Автоматизация процессов</h3>
-            <p>Дайте клиенту возможность самому рассчитать стоимость, пройти опрос или записаться.</p>
-          </div>
-          <div class="service-offer">
-            <p class="service-price"><strong>От 8 000 ₽</strong> за калькуляторы и квизы</p>
-            <a href="cases/fixlab.html#feature-title">Калькулятор ремонта в демо FIXLAB</a>
-          </div>
-        </li>
-        <li>
-          <div class="service-copy">
-            <h3>Техническое обслуживание</h3>
-            <p>Поддерживайте сайт в рабочем состоянии и обновляйте страницы по мере изменений в бизнесе.</p>
-          </div>
-          <div class="service-offer">
-            <dl class="service-prices">
-              <div><dt>Базовое</dt><dd>4 900 ₽/мес.</dd></div>
-              <div><dt>Бизнес</dt><dd>8 900 ₽/мес.</dd></div>
-              <div><dt>Расширенное</dt><dd>14 900 ₽/мес.</dd></div>
-            </dl>
-            <a href="cases/legal-technology.html#feature-title">Пример для сопровождения — двуязычный каталог Legal Technology</a>
-          </div>
-        </li>
-      </ul>
+    </section>
+    <section class="editorial" id="approach" aria-labelledby="approach-title">
+      <div class="editorial-intro"><h2 id="approach-title">Подход к работе</h2></div>
+      <div class="process">
+          <div><h3>Разбираем задачу</h3><p>Определяем, кто пользуется продуктом, что хочет сделать и как проверить результат.</p></div>
+          <div><h3>Проектируем сценарий</h3><p>Связываем экраны, данные и действия команды. До разработки согласуем объём и ограничения.</p></div>
+          <div><h3>Проверяем результат</h3><p>Проходим путь клиента и сотрудника на телефоне и компьютере, проверяем ошибки, клавиатуру и прямые ссылки.</p></div>
+      </div>
     </section>
   </main>
-
-  <footer class="contact" id="contact">
-    <p class="kicker"><span class="signal-mark" aria-hidden="true"></span>SOLUS STUDIO</p>
-    <div class="contact-main">
-      <h2>Обсудим<br>проект?</h2>
-      <div>
-        <p>Расскажите, что хотите запустить или автоматизировать. Обсудим задачу и объём работ.</p>
-        <a class="button button-acid" href="https://t.me/N1xxxs" aria-label="Написать @N1xxxs в Telegram">Telegram&nbsp; @N1xxxs</a>
-      </div>
-    </div>
-    <div class="contact-end"><span>Сайты, интерфейсы и автоматизация</span><a href="#top">Наверх</a></div>
-  </footer>
+  <footer id="contact"><div class="wrap">
+    <div class="footer-main"><div><h2 id="contact-title">Обсудим проект?</h2><p>Расскажите, что хотите запустить или автоматизировать. Обсудим задачу и объём работ.</p></div>
+      <a class="telegram" href="https://t.me/N1xxxs">Telegram @N1xxxs ↗</a></div>
+    <div class="end"><span>SOLUS STUDIO</span><a href="#top">Наверх ↑</a></div>
+  </div></footer>
 </body>
 </html>
