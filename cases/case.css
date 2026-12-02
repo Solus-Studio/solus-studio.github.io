@@ -52,6 +52,8 @@ h2 { font-size: clamp(32px, 3.4vw, 65px); line-height: 1.04; letter-spacing: -.0
 .body { margin-block: 18px; max-width: 49ch; font-size: clamp(17px, 1.35vw, 23px); line-height: 1.5; }
 .limits { max-width: 55ch; color: var(--muted); line-height: 1.52; font-size: .94rem; }
 .text-link { display: inline-flex; align-items: center; min-height: 44px; gap: .55em; margin-top: 11px; font-weight: 700; }
+.contact-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.contact-options .action { white-space: nowrap; }
 .contact { justify-content: space-between; gap: 22px; padding-block: clamp(50px, 6vw, 105px); }
 footer { justify-content: space-between; flex-wrap: wrap; gap: 10px 24px; padding-block: 18px 34px; border-top: 1px solid var(--ink); }
 footer strong { margin-inline: .5em; }

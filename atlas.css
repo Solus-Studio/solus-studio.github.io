@@ -67,6 +67,7 @@ h1 em { font-family: var(--serif); font-weight: 400; letter-spacing: -.09em; }
 footer { background: var(--ink); color: var(--paper); padding: 48px 0 20px; }
 .footer-main { display: flex; justify-content: space-between; align-items: flex-end; gap: 28px; }
 footer p { max-width: 48ch; margin: 0; color: #d3d4c6; }
+.contact-options { display: flex; flex-wrap: wrap; gap: 8px; }
 .telegram { display: inline-block; padding: 14px 18px; background: var(--lime); color: var(--ink); text-decoration: none; font-weight: 700; white-space: nowrap; }
 .end { border-top: 1px solid #666959; margin-top: 38px; padding-top: 18px; font-size: 14px; }
 footer a:focus-visible { outline-color: var(--lime); }
@@ -116,7 +117,7 @@ footer a:focus-visible { outline-color: var(--lime); }
   .service-row p, .process p { font-size: 15px; }
   .footer-main { display: block; }
   footer { padding-top: 35px; }
-  .telegram { margin-top: 18px; }
+  .contact-options { margin-top: 18px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
